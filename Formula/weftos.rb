@@ -1,40 +1,40 @@
 class Weftos < Formula
   desc "WeftOS: A portable AI kernel with process management, mesh networking, and cognitive substrate"
   homepage "https://github.com/WeftOS/weftos"
-  version "0.8.4"
+  version "0.8.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.4/weftos-aarch64-apple-darwin.tar.gz"
-      sha256 "b5a735ef0e445cfca55ae9dd9376e008f3fe92e87b11b9c2a863463458a0433e"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/weftos-aarch64-apple-darwin.tar.gz"
+      sha256 "79025bfd3030e3eb67c5bafd41be86a4d7fd9d1e3301cec82d1c2c4f0af7baf4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.4/weftos-x86_64-apple-darwin.tar.gz"
-      sha256 "4771d916f7970ab65bc0061c3c683b78725f2ec35534404b75a8540d515b3ba9"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/weftos-x86_64-apple-darwin.tar.gz"
+      sha256 "ced87b7d768895ae3dcee8af495b63a68707de56b65116845e87ee11f8b147c6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.4/weftos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3a27519029091acad386eabe0a03a6bc76d2ef3c79cdfc514f67f82463d6011a"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/weftos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3cb837384a5f8c97d6c499e89ced09858bf10f4ea890712503b7a08110063bfd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.4/weftos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "15f7c10aee6226b64de84e2337e4d2011fc043556ab0da95cad96a8390cbf06f"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/weftos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c3a0f796f893cefd4ea7ca648c3b41edfa00019341432b73ebb301131ee3df21"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
-    "aarch64-unknown-linux-gnu": {},
+    "aarch64-apple-darwin":               {},
+    "aarch64-unknown-linux-gnu":          {},
     "aarch64-unknown-linux-musl-dynamic": {},
-    "aarch64-unknown-linux-musl-static": {},
-    "x86_64-apple-darwin": {},
-    "x86_64-pc-windows-gnu": {},
-    "x86_64-unknown-linux-gnu": {},
-    "x86_64-unknown-linux-musl-dynamic": {},
-    "x86_64-unknown-linux-musl-static": {}
-  }
+    "aarch64-unknown-linux-musl-static":  {},
+    "x86_64-apple-darwin":                {},
+    "x86_64-pc-windows-gnu":              {},
+    "x86_64-unknown-linux-gnu":           {},
+    "x86_64-unknown-linux-musl-dynamic":  {},
+    "x86_64-unknown-linux-musl-static":   {},
+  }.freeze
 
   def target_triple
     cpu = Hardware::CPU.arm? ? "aarch64" : "x86_64"
