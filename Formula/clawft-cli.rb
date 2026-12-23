@@ -1,25 +1,25 @@
 class ClawftCli < Formula
   desc "CLI binary (weft) for clawft"
   homepage "https://github.com/WeftOS/weftos"
-  version "0.8.5"
+  version "0.8.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "a7dc5d2718a274a6f533f914924b3f8ae3cf10846d0344eabceb5e1da7da1b97"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "e4d6435db05d95f72aae45a59a0a7b7e68e73527e381c62458d92e48b8c23fd8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "3bbf95892cd76115f4f36b55e35e1021593b3e4051cb3e1e9d3daa79400ea2bd"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "502d017b9daa203e7aeaacc52cb56921a426078bb990d2f9e2d8d725b0f91e87"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "552b489565690c06909f0caf6859c84f7c121a5ec82ec4d7fb736e16b6fd3361"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ee6441451c698379622a6be1f386d8a6e5350f651c6a1cd2fe98906d8ff71816"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3c88f504c9dbd8520e683772666474fc37986e6ef29655ff66ea7502fd277ef6"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d4178b2ee39e823e67371b1fec8a2363d2bc634994b54bf6d83af52c7d28da0e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
