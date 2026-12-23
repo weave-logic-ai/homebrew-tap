@@ -1,25 +1,25 @@
 class ClawftGuiEgui < Formula
   desc "egui/eframe native GUI spike for ClawFT — ports the 12 core UI blocks"
   homepage "https://github.com/WeftOS/weftos"
-  version "0.8.5"
+  version "0.8.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-gui-egui-aarch64-apple-darwin.tar.gz"
-      sha256 "b1f78281cde3f72cc50722d1f3defddd14c2341fa66bb348c890d62b7a70fe2c"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-gui-egui-aarch64-apple-darwin.tar.gz"
+      sha256 "8a12310251fb38b60d27eb901865732d970c9757bb5c2702e3c41021cbbfab8f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-gui-egui-x86_64-apple-darwin.tar.gz"
-      sha256 "d0aaf58f56ba4dbdd58fb192b42f507e7f5e311f4c64f97bc16ca23c4d335e28"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-gui-egui-x86_64-apple-darwin.tar.gz"
+      sha256 "266de6bf1e33a847c3bb122e145826b78ef493563b787b949df38a5ba8419515"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-gui-egui-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "23512d127984544814cd281904cab4fb810b382b85b381b5110d9925ed149a68"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-gui-egui-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "02b84d9e4dac7a38ece1988cbe528d7d1bf315dc124bb07767516762d56f78fb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.5/clawft-gui-egui-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9b37a1341d1008ae320d1e7bc329903cbe811991a653d35150e8f5124fab7792"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-gui-egui-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9589803feecf9c8f8fb25ca23c3a5e9966c2a092600a3a6aac98e11367c369bc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
