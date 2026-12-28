@@ -1,25 +1,25 @@
 class ClawftWeave < Formula
   desc "WeftOS operator CLI (weaver) — kernel management, services, and agent orchestration"
   homepage "https://github.com/WeftOS/weftos"
-  version "0.8.6"
+  version "0.8.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-weave-aarch64-apple-darwin.tar.gz"
-      sha256 "9a4a719797d93ac8823cdd322dafff055e2166a70cdea176d079852a77ab07e1"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/clawft-weave-aarch64-apple-darwin.tar.gz"
+      sha256 "21e1fc467b9606ef2c19d4a2144634a779bc3a72e799c92aff8e6e4160b38571"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-weave-x86_64-apple-darwin.tar.gz"
-      sha256 "d1abe570d5e8c72753f896dbad2dfbbc3950f6381d3e1528e1ef6824f6eee9ac"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/clawft-weave-x86_64-apple-darwin.tar.gz"
+      sha256 "5fefd0fda0e36d1bb310d3662f6f6d0b91fb16b4f315f8f23e06ca47a6abb693"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-weave-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6cebad36949269ae9820b43660a72aa6e4cd2a0fe91bf49e8cf1f26fe9799145"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/clawft-weave-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2a404b91d965536de1d2af72cf13241b3506b96c8abcd9ac4a4de67df4996ea4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/clawft-weave-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6dcfce33ea7a842324120f0d8e1c3af503902b3f0841e0f41b8311d17b8abd3c"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/clawft-weave-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "99fb7ee06241bdf69a992d7e3f7435ea2fe1a710ae8120e2cd62b6a406831f37"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
