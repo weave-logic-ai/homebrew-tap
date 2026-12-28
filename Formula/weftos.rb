@@ -1,25 +1,25 @@
 class Weftos < Formula
   desc "WeftOS: A portable AI kernel with process management, mesh networking, and cognitive substrate"
   homepage "https://github.com/WeftOS/weftos"
-  version "0.8.6"
+  version "0.8.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/weftos-aarch64-apple-darwin.tar.gz"
-      sha256 "c0622171c23b8d787997bd8d01e782ddda30ce3a5edbc63b6947de2f46fca384"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/weftos-aarch64-apple-darwin.tar.gz"
+      sha256 "31331f5744f097c81e686fca93e736101ef4a6ea978b4788ddee7b1640d98bfe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/weftos-x86_64-apple-darwin.tar.gz"
-      sha256 "2bd379ed2dd0c5612dfe4a7bf3e80a046ff6f7649a376e7475ccae2e5a7f9ef8"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/weftos-x86_64-apple-darwin.tar.gz"
+      sha256 "1cb6b467d0eda745786d148602890580863da690240712c10741fc3d26024df6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/weftos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4909da56f40d91f7ddf906b1157800480f9d3c1bfbcc7e797ef899f46998771c"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/weftos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d37aa91e16c2bb711547f578b1f82ca5061696cf8b4f10733e5a9dfd93aba350"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/WeftOS/weftos/releases/download/v0.8.6/weftos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6cbf2c95607c9459f46dff9d608afec24a12b87684b4253d2ba0e9e34480af73"
+      url "https://github.com/WeftOS/weftos/releases/download/v0.8.7/weftos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f9d9d671efd6c79d870b4c33bfeaac926eecca5f6480cbf41553da9155bfe714"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
